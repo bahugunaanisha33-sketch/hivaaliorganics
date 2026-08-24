@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hivaali Organics | About</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header / Navbar ===== -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="images/icons/logo.png" alt="Hivaali Organics Logo">
+      <span class="brand-name">Hivaali Organics</span>
+    </div>
+    <nav class="nav-links">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html" id="nav-contact-link">Contact</a></li>
+        <li id="nav-user-item"><a href="contact.html" id="nav-user-link">Login</a></li>
+        <li>
+          <a href="#" id="cart-toggle-btn" class="cart-icon-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="nav-icon"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg>
+            <span class="cart-badge" id="cart-badge-count">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Page Banner ===== -->
+  <section class="page-banner">
+    <h1 class="page-title reveal-on-scroll reveal-fade-up">Our Story</h1>
+  </section>
+
+  <!-- ===== About Main Content ===== -->
+  <section class="about-main">
+    <img src="images/about/our-story.jpg" alt="Our Story" class="reveal-on-scroll reveal-fade-left">
+    <div class="about-text reveal-on-scroll reveal-fade-right">
+      <h2 class="section-title">From Hills to Hivaali</h2>
+      <p>Hivaali Organics was born from a love for the pure, wholesome food of Uttarakhand's hills. We work directly with local pahadi farmers and families to bring authentic achaar, juices, rice, and daals to your home.</p>
+    </div>
+  </section>
+
+  <!-- ===== Our Values ===== -->
+  <section class="values">
+    <h2 class="section-title reveal-on-scroll reveal-fade-up">Our Values</h2>
+    <div class="values-grid">
+      <div class="value-card reveal-on-scroll reveal-scale-in">
+        <img src="images/icons/value-purity.png" alt="Purity">
+        <h3 class="value-title">Purity</h3>
+        <p class="value-description">No preservatives, no shortcuts — just real pahadi ingredients.</p>
+      </div>
+      <div class="value-card reveal-on-scroll reveal-scale-in">
+        <img src="images/icons/value-community.png" alt="Community">
+        <h3 class="value-title">Community</h3>
+        <p class="value-description">Supporting local farmers and hill communities directly.</p>
+      </div>
+      <div class="value-card reveal-on-scroll reveal-scale-in">
+        <img src="images/icons/value-tradition.png" alt="Tradition">
+        <h3 class="value-title">Tradition</h3>
+        <p class="value-description">Recipes passed down through generations of pahadi households.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Team Section ===== -->
+  <section class="team">
+    <h2 class="section-title reveal-on-scroll reveal-fade-up">Meet the Team</h2>
+    <div class="team-grid">
+      <div class="team-card reveal-on-scroll reveal-scale-in">
+        <img src="images/about/team-member1.jpg" alt="Team Member">
+        <h3 class="team-name">Team Member Name</h3>
+        <p class="team-role">Role</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="brand-name">Hivaali Organics</span>
+        <p>From Hills to Hivaali</p>
+      </div>
+      <nav class="footer-links">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer-copy">&copy; 2026 Hivaali Organics. All rights reserved.</p>
+  </footer>
+
+  <!-- ===== Shopping Cart Drawer Overlay ===== -->
+  <div id="cart-drawer-overlay" class="cart-drawer-overlay"></div>
+  <div id="cart-drawer" class="cart-drawer">
+    <div class="cart-drawer-header">
+      <h2>Shopping Cart</h2>
+      <button id="cart-close-btn" class="cart-close-btn">&times;</button>
+    </div>
+    
+    <div class="cart-drawer-body">
+      <div class="cart-empty-message" id="cart-empty-message">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="empty-cart-icon"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007ZM8.625 10.5a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm7.5 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z" /></svg>
+        <p>Your cart is empty.</p>
+        <a href="products.html" class="btn btn-secondary">Shop Our Products</a>
+      </div>
+      <div id="cart-items-container" class="cart-items-container"></div>
+    </div>
+    
+    <div class="cart-drawer-footer" id="cart-drawer-footer" style="display: none;">
+      <div class="cart-summary">
+        <div class="cart-summary-row">
+          <span>Subtotal:</span>
+          <span id="cart-subtotal">₹0.00</span>
+        </div>
+        <div class="cart-summary-row">
+          <span>Delivery Charge:</span>
+          <span id="cart-delivery">₹50.00</span>
+        </div>
+        <div class="cart-summary-row total">
+          <span>Grand Total:</span>
+          <span id="cart-total">₹0.00</span>
+        </div>
+      </div>
+      <button id="cart-checkout-btn" class="btn btn-primary btn-block">Proceed to Checkout</button>
+      
+      <!-- Checkout Address Form -->
+      <div id="checkout-form-container" class="checkout-form-container" style="display: none;">
+        <h3>Shipping Information</h3>
+        <form id="checkout-form">
+          <div class="form-group">
+            <label for="shipping-address">Address Line 1</label>
+            <input type="text" id="shipping-address" required>
+          </div>
+          <div class="form-row">
+            <div class="form-group col">
+              <label for="shipping-city">City</label>
+              <input type="text" id="shipping-city" required>
+            </div>
+            <div class="form-group col">
+              <label for="shipping-state">State</label>
+              <input type="text" id="shipping-state" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group col">
+              <label for="shipping-pincode">Pincode</label>
+              <input type="text" id="shipping-pincode" required>
+            </div>
+            <div class="form-group col">
+              <label for="shipping-phone">Phone Number</label>
+              <input type="text" id="shipping-phone" required>
+            </div>
+          </div>
+          <div class="checkout-actions">
+            <button type="button" id="checkout-back-btn" class="btn btn-secondary">Back</button>
+            <button type="submit" class="btn btn-primary">Place Order</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

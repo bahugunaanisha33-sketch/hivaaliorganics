@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hivaali Organics | Contact</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ===== Header / Navbar ===== -->
+  <header class="navbar">
+    <div class="logo">
+      <img src="images/icons/logo.png" alt="Hivaali Organics Logo">
+      <span class="brand-name">Hivaali Organics</span>
+    </div>
+    <nav class="nav-links">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li id="nav-user-item"><a href="contact.html" id="nav-user-link">Login</a></li>
+        <li>
+          <a href="#" id="cart-toggle-btn" class="cart-icon-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="nav-icon"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg>
+            <span class="cart-badge" id="cart-badge-count">0</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== Page Banner ===== -->
+  <section class="page-banner">
+    <h1 class="page-title reveal-on-scroll reveal-fade-up">Get In Touch</h1>
+  </section>
+
+  <!-- ===== Contact Details ===== -->
+  <section class="contact-info">
+    <div class="contact-info-item reveal-on-scroll reveal-scale-in">
+      <img src="images/icons/icon-location.png" alt="Location">
+      <p>Dehradun, Uttarakhand</p>
+    </div>
+    <div class="contact-info-item reveal-on-scroll reveal-scale-in">
+      <img src="images/icons/icon-phone.png" alt="Phone">
+      <p>+91 00000 00000</p>
+    </div>
+    <div class="contact-info-item reveal-on-scroll reveal-scale-in">
+      <img src="images/icons/icon-email.png" alt="Email">
+      <p>hello@hivaaliorganics.com</p>
+    </div>
+  </section>
+
+  <!-- ===== Contact / Signup Form ===== -->
+  <section class="contact-form-section">
+    <div class="form-container reveal-on-scroll reveal-fade-up">
+      
+      <!-- Auth forms (hidden when logged in) -->
+      <div id="auth-forms-wrapper">
+        <div class="form-tabs">
+          <button type="button" class="tab-btn active" id="tab-signup">Sign Up</button>
+          <button type="button" class="tab-btn" id="tab-login">Log In</button>
+        </div>
+        
+        <h2 class="section-title" id="form-title">Create an Account</h2>
+        
+        <form id="auth-form" class="signup-form">
+          <!-- Name Field (Signup Only) -->
+          <div class="form-group" id="group-name">
+            <label for="signup-name">Name</label>
+            <input type="text" id="signup-name" required>
+          </div>
+
+          <!-- Email Field (Both) -->
+          <div class="form-group" id="group-email">
+            <label for="signup-email">Email</label>
+            <input type="email" id="signup-email" required>
+            <p id="email-error" class="form-error"></p>
+          </div>
+
+          <!-- Password Field (Both) -->
+          <div class="form-group" id="group-password">
+            <label for="signup-password">Password</label>
+            <div class="password-wrapper">
+              <input type="password" id="signup-password" required>
+              <button type="button" class="toggle-password" id="toggle-pass-1" aria-label="Toggle Password Visibility">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 0 1 0-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178Z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg>
+              </button>
+            </div>
+            <!-- Password Strength Meter -->
+            <div class="strength-meter-container" id="strength-meter-container">
+              <div class="strength-bar" id="strength-bar"></div>
+              <p id="password-strength-text" class="strength-text">Password strength</p>
+            </div>
+            <p id="password-error" class="form-error"></p>
+          </div>
+
+          <!-- Confirm Password Field (Signup Only) -->
+          <div class="form-group" id="group-confirm-password">
+            <label for="signup-confirm-password">Confirm Password</label>
+            <div class="password-wrapper">
+              <input type="password" id="signup-confirm-password" required>
+              <button type="button" class="toggle-password" id="toggle-pass-2" aria-label="Toggle Confirm Password Visibility">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-6 h-6"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 0 1 0-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178Z" /><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg>
+              </button>
+            </div>
+            <p id="confirm-password-error" class="form-error"></p>
+          </div>
+
+          <!-- Message Field (Signup Only) -->
+          <div class="form-group" id="group-message">
+            <label for="signup-message">Message</label>
+            <textarea id="signup-message" rows="4"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="submit-btn">Create Account</button>
+        </form>
+        <p id="form-success-message" class="form-message"></p>
+      </div>
+      
+      <!-- Profile Dashboard Container (shown when logged in) -->
+      <div id="profile-container" class="profile-container" style="display: none;">
+        <h2 class="section-title">My Account</h2>
+        <div class="profile-info-card">
+          <div class="profile-avatar">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="avatar-icon"><path stroke-linecap="round" stroke-linejoin="round" d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982 2.975m11.963 0a9 9 0 1 0-11.963 0m11.963 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" /></svg>
+          </div>
+          <div class="profile-details">
+            <p><strong>Name:</strong> <span id="profile-name">Loading...</span></p>
+            <p><strong>Email:</strong> <span id="profile-email">Loading...</span></p>
+            <button id="logout-btn" class="btn btn-secondary logout-btn">Log Out</button>
+          </div>
+        </div>
+        
+        <div class="orders-section">
+          <h3>My Orders</h3>
+          <div id="orders-loading" class="orders-loading">Loading your order history...</div>
+          <div id="orders-empty" class="orders-empty" style="display: none;">
+            <p>You haven't placed any orders yet.</p>
+            <a href="products.html" class="btn btn-primary">Start Shopping</a>
+          </div>
+          <div id="orders-list" class="orders-list" style="display: none;"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <span class="brand-name">Hivaali Organics</span>
+        <p>From Hills to Hivaali</p>
+      </div>
+      <nav class="footer-links">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="footer-copy">&copy; 2026 Hivaali Organics. All rights reserved.</p>
+  </footer>
+
+  <!-- ===== Shopping Cart Drawer Overlay ===== -->
+  <div id="cart-drawer-overlay" class="cart-drawer-overlay"></div>
+  <div id="cart-drawer" class="cart-drawer">
+    <div class="cart-drawer-header">
+      <h2>Shopping Cart</h2>
+      <button id="cart-close-btn" class="cart-close-btn">&times;</button>
+    </div>
+    
+    <div class="cart-drawer-body">
+      <div class="cart-empty-message" id="cart-empty-message">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="empty-cart-icon"><path stroke-linecap="round" stroke-linejoin="round" d="M15.75 10.5V6a3.75 3.75 0 1 0-7.5 0v4.5m11.356-1.993 1.263 12c.07.665-.45 1.243-1.119 1.243H4.25a1.125 1.125 0 0 1-1.12-1.243l1.264-12A1.125 1.125 0 0 1 5.513 7.5h12.974c.576 0 1.059.435 1.119 1.007ZM8.625 10.5a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Zm7.5 0a.375.375 0 1 1-.75 0 .375.375 0 0 1 .75 0Z" /></svg>
+        <p>Your cart is empty.</p>
+        <a href="products.html" class="btn btn-secondary">Shop Our Products</a>
+      </div>
+      <div id="cart-items-container" class="cart-items-container"></div>
+    </div>
+    
+    <div class="cart-drawer-footer" id="cart-drawer-footer" style="display: none;">
+      <div class="cart-summary">
+        <div class="cart-summary-row">
+          <span>Subtotal:</span>
+          <span id="cart-subtotal">₹0.00</span>
+        </div>
+        <div class="cart-summary-row">
+          <span>Delivery Charge:</span>
+          <span id="cart-delivery">₹50.00</span>
+        </div>
+        <div class="cart-summary-row total">
+          <span>Grand Total:</span>
+          <span id="cart-total">₹0.00</span>
+        </div>
+      </div>
+      <button id="cart-checkout-btn" class="btn btn-primary btn-block">Proceed to Checkout</button>
+      
+      <!-- Checkout Address Form -->
+      <div id="checkout-form-container" class="checkout-form-container" style="display: none;">
+        <h3>Shipping Information</h3>
+        <form id="checkout-form">
+          <div class="form-group">
+            <label for="shipping-address">Address Line 1</label>
+            <input type="text" id="shipping-address" required>
+          </div>
+          <div class="form-row">
+            <div class="form-group col">
+              <label for="shipping-city">City</label>
+              <input type="text" id="shipping-city" required>
+            </div>
+            <div class="form-group col">
+              <label for="shipping-state">State</label>
+              <input type="text" id="shipping-state" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group col">
+              <label for="shipping-pincode">Pincode</label>
+              <input type="text" id="shipping-pincode" required>
+            </div>
+            <div class="form-group col">
+              <label for="shipping-phone">Phone Number</label>
+              <input type="text" id="shipping-phone" required>
+            </div>
+          </div>
+          <div class="checkout-actions">
+            <button type="button" id="checkout-back-btn" class="btn btn-secondary">Back</button>
+            <button type="submit" class="btn btn-primary">Place Order</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

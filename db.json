@@ -1,0 +1,221 @@
+{
+  "Product": [
+    {
+      "name": "Aam Achaar",
+      "category": "achaar",
+      "description": "Tangy and spicy homemade mango pickle made with premium mustard oil.",
+      "price": 250,
+      "image": "images/products/achaar-aam.jpg",
+      "stock": 50,
+      "_id": "osma4iymt1gjl8u",
+      "createdAt": "2026-08-20T11:49:11.886Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    },
+    {
+      "name": "Kathal Achaar",
+      "category": "achaar",
+      "description": "Traditional jackfruit pickle with a blend of aromatic spices.",
+      "price": 280,
+      "image": "images/products/achaar-kathal.jpg",
+      "stock": 30,
+      "_id": "83vw8s5mt1gjl8v",
+      "createdAt": "2026-08-20T11:49:11.887Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    },
+    {
+      "name": "Lingda Achaar",
+      "category": "achaar",
+      "description": "Rare Himalayan fiddlehead fern pickle, harvested wild from hill valleys.",
+      "price": 320,
+      "image": "images/products/achaar-lingda.jpg",
+      "stock": 20,
+      "_id": "7otbkrvmt1gjl8v",
+      "createdAt": "2026-08-20T11:49:11.887Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    },
+    {
+      "name": "Gwiraal Achaar",
+      "category": "achaar",
+      "description": "Authentic orchid flower bud pickle, a local pahadi delicacy.",
+      "price": 300,
+      "image": "images/products/achaar-gwiraal.jpg",
+      "stock": 25,
+      "_id": "a47mu3lmt1gjl8v",
+      "createdAt": "2026-08-20T11:49:11.887Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    },
+    {
+      "name": "Aamla Achaar",
+      "category": "achaar",
+      "description": "Healthy and tangy gooseberry pickle, rich in Vitamin C.",
+      "price": 240,
+      "image": "images/products/achaar-aamla.jpg",
+      "stock": 40,
+      "_id": "xs15ly8mt1gjl8v",
+      "createdAt": "2026-08-20T11:49:11.887Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    },
+    {
+      "name": "Lehsun Achaar",
+      "category": "achaar",
+      "description": "Garlic pickle spiced to perfection, loaded with local hill garlic.",
+      "price": 260,
+      "image": "images/products/achaar-lehsun.jpg",
+      "stock": 35,
+      "_id": "rebaewmmt1gjl8v",
+      "createdAt": "2026-08-20T11:49:11.887Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    },
+    {
+      "name": "Mix Achaar",
+      "category": "achaar",
+      "description": "A combination of local organic vegetables pickled with traditional methods.",
+      "price": 230,
+      "image": "images/products/achaar-mix.jpg",
+      "stock": 45,
+      "_id": "il2oy57mt1gjl8v",
+      "createdAt": "2026-08-20T11:49:11.887Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    },
+    {
+      "name": "Malta Juice",
+      "category": "juice",
+      "description": "Freshly squeezed juice from local Malta (sweet orange) of Uttarakhand.",
+      "price": 180,
+      "image": "images/products/juice-malta.jpg",
+      "stock": 60,
+      "_id": "qz2g8d9mt1gjl8v",
+      "createdAt": "2026-08-20T11:49:11.887Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    },
+    {
+      "name": "Amla Juice",
+      "category": "juice",
+      "description": "Pure extract of organic hill amla, rich in antioxidants.",
+      "price": 200,
+      "image": "images/products/juice-category.jpg",
+      "stock": 50,
+      "_id": "isoxhm6mt1gjl8v",
+      "createdAt": "2026-08-20T11:49:11.887Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    },
+    {
+      "name": "Buransh Juice",
+      "category": "juice",
+      "description": "Premium Himalayan Rhododendron flower juice, good for the heart.",
+      "price": 220,
+      "image": "images/products/juice-buransh.jpg",
+      "stock": 40,
+      "_id": "lle9gxdmt1gjl8v",
+      "createdAt": "2026-08-20T11:49:11.887Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    },
+    {
+      "name": "Pahadi Laal Chawal",
+      "category": "chawal",
+      "description": "Traditional nutrient-dense red rice cultivated in the high hills.",
+      "price": 150,
+      "image": "images/products/chawal-category.jpg",
+      "stock": 100,
+      "_id": "4ssc0kzmt1gjl8v",
+      "createdAt": "2026-08-20T11:49:11.887Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    },
+    {
+      "name": "Pahadi Rajma",
+      "category": "daal",
+      "description": "Organic red kidney beans grown in the pristine climate of Uttarakhand.",
+      "price": 190,
+      "image": "images/products/daal-category.jpg",
+      "stock": 80,
+      "_id": "polr4p4mt1gjl8v",
+      "createdAt": "2026-08-20T11:49:11.887Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    },
+    {
+      "name": "Udad Daal",
+      "category": "daal",
+      "description": "High-protein whole black gram lentils, organically harvested.",
+      "price": 120,
+      "image": "images/products/daal-category.jpg",
+      "stock": 95,
+      "_id": "9uyf7pgmt1gjl8v",
+      "createdAt": "2026-08-20T11:49:11.887Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    },
+    {
+      "name": "Sonth Daal",
+      "category": "daal",
+      "description": "Traditional dried ginger-flavored hill lentils.",
+      "price": 140,
+      "image": "images/products/daal-category.jpg",
+      "stock": 75,
+      "_id": "o5q4z38mt1gjl8v",
+      "createdAt": "2026-08-20T11:49:11.887Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    },
+    {
+      "name": "Soyabean Daal",
+      "category": "daal",
+      "description": "Organic black soyabean daal, rich in proteins and fiber.",
+      "price": 110,
+      "image": "images/products/daal-category.jpg",
+      "stock": 90,
+      "_id": "syh18k7mt1gjl8v",
+      "createdAt": "2026-08-20T11:49:11.887Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    },
+    {
+      "name": "Chaunsa Daal",
+      "category": "daal",
+      "description": "Traditional roasted black gram lentils, extremely aromatic.",
+      "price": 130,
+      "image": "images/products/daal-category.jpg",
+      "stock": 85,
+      "_id": "rqz2r8wmt1gjl8v",
+      "createdAt": "2026-08-20T11:49:11.887Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    },
+    {
+      "name": "Kaali Daal",
+      "category": "daal",
+      "description": "Uttarakhand special black lentils grown without pesticides.",
+      "price": 120,
+      "image": "images/products/daal-category.jpg",
+      "stock": 85,
+      "_id": "nzfh85xmt1gjl8v",
+      "createdAt": "2026-08-20T11:49:11.887Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    },
+    {
+      "name": "Bhatt ki Daal",
+      "category": "daal",
+      "description": "Unique local black beans, the star ingredient of Bhatt ki Churkani.",
+      "price": 160,
+      "image": "images/products/daal-category.jpg",
+      "stock": 70,
+      "_id": "8ll6ecumt1gjl8v",
+      "createdAt": "2026-08-20T11:49:11.887Z",
+      "updatedAt": "2026-08-20T11:49:11.887Z"
+    }
+  ],
+  "User": [
+    {
+      "name": "anny",
+      "email": "bahugunanisha33@gmail.com",
+      "password": "$2a$10$cPxkuUXyS097wFi6fYjHF.qZzoR4Bl.JISjfouY4mcJ.Klc.4gAyO",
+      "_id": "yq0qgscmt1gmaiz",
+      "updatedAt": "2026-08-20T11:51:17.964Z",
+      "createdAt": "2026-08-20T11:51:17.964Z"
+    },
+    {
+      "name": "anny",
+      "email": "bahugunaanny@gmail.com",
+      "password": "$2a$10$e4lF6rS84GyuMPLbklAYw.Iu4oJK23JvNes5lY8vm///9jbzPIIKW",
+      "_id": "u5ov0acmt1gmq2p",
+      "updatedAt": "2026-08-20T11:51:38.114Z",
+      "createdAt": "2026-08-20T11:51:38.114Z"
+    }
+  ],
+  "Order": []
+}
